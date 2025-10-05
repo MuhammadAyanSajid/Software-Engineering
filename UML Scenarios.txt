@@ -1,0 +1,12 @@
+We will be designing a simple online shopping portal. The system will allow more than one categories and different brands under that category. A customer can choose different items of different brands of categories. Then the customer login to give payment and card details and address for shipment. The Administrator can update the categories and brands etc. and also verifies customer details.
+
+
+ 
+
+
+
+
+
+
+
+A hostel has multiple rooms, each identified by a unique room number. Rooms can either be single, double, or dormitory-style and are categorized based on their occupancy type. Every room has a room type, rent, and availability status. A student residing in the hostel is assigned to a specific room. Students have details such as name, ID, age, phone number, and duration of stay. Each student can request room changes, subject to availability. Hostel management includes wardens and staff members who oversee day-to-day operations. Wardens have details such as name, ID, contact information, and assigned blocks. Staff members are responsible for maintenance, cleaning, and mess management. The mess provides daily meals for students. Students can opt for the mess or manage their own meals. The mess records the meal plan, dining schedule, and charges, which are added to the student's monthly bill. The system maintains a fee record for each student, including room rent, mess charges, and other fees. The student must pay the dues monthly, and the system tracks payments and pending balances.
